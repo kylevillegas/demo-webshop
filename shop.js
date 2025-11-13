@@ -1,8 +1,4 @@
-const PRODUCTS = {
-  apple: { name: "Apple", emoji: "🍏" },
-  banana: { name: "Banana", emoji: "🍌" },
-  lemon: { name: "Lemon", emoji: "🍋" },
-};
+const PRODUCTS = {};
 
 function getBasket() {
   try {
